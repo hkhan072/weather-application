@@ -1,2 +1,2 @@
 # weather-application
-Created weather application with the help of A.I. 
+Created weather application with the dynamic changing background according to the current weather.
